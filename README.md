@@ -2,35 +2,50 @@
 <!-- ========================================================= -->
 <!--                  ARNAV SINGH // GITHUB                    -->
 <!-- ========================================================= -->
- <div align="center">
+  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0B192B,100:164E63&height=220&section=header&text=ARNAV%20SINGH&fontSize=72&fontColor=E2F3F8&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%26%20AI&descSize=16&descColor=67E8F9&descAlignY=70"/>
+<h1>ARNAV SINGH</h1>
+
+<h3>Software Engineer | Backend Developer | AI Enthusiast</h3>
+
+<p>
+Building reliable backend systems, solving complex problems, and exploring intelligent applications.
+</p>
 
 <br/>
 
-**Building systems. Solving problems. Exploring what's next.**
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+MySQL+%7C+Redis;Backend+Engineering+%26+System+Design;Exploring+LLMs%2C+RAG+%26+Agentic+AI;900%2B+Problems+Solved+%7C+LeetCode+1658"/>
-
-<br/><br/>
-
-<a href="https://github.com/knightrishi"><img src="https://img.shields.io/badge/GitHub-Profile-0B192B?style=for-the-badge&logo=github&logoColor=67E8F9"/></a>
-<a href="https://linkedin.com/in/arnav-singh-851476318"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B192B?style=for-the-badge&logo=linkedin&logoColor=67E8F9"/></a>
-<a href="https://leetcode.com/u/trench_born/"><img src="https://img.shields.io/badge/LeetCode-1658-0B192B?style=for-the-badge&logo=leetcode&logoColor=FFA116"/></a>
-<a href="https://knightrishi.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore-0B192B?style=for-the-badge&logo=googlechrome&logoColor=67E8F9"/></a>
+<img src="https://img.shields.io/badge/JAVA-Backend%20Development-0B192B?style=flat-square&logo=openjdk&logoColor=67E8F9"/>
+<img src="https://img.shields.io/badge/SPRING%20BOOT-REST%20APIs-0B192B?style=flat-square&logo=springboot&logoColor=6DB33F"/>
+<img src="https://img.shields.io/badge/REDIS-Distributed%20Systems-0B192B?style=flat-square&logo=redis&logoColor=DC382D"/>
+<img src="https://img.shields.io/badge/AI-LLMs%20%26%20RAG-0B192B?style=flat-square&logo=openai&logoColor=67E8F9"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=knightrishi&label=PROFILE+VIEWS&color=0891B2&style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/github/followers/knightrishi?label=Followers&style=flat-square&color=0891B2&labelColor=020617"/>
+<a href="https://github.com/knightrishi">
+<img src="https://img.shields.io/badge/GitHub-Explore-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/arnav-singh-851476318">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0969DA?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/trench_born/">
+<img src="https://img.shields.io/badge/LeetCode-1658-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+<a href="https://knightrishi.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 <br/><br/>
 
-<img width="85%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+<img src="https://komarev.com/ghpvc/?username=knightrishi&label=PROFILE+VIEWS&color=0891B2&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/knightrishi?label=Followers&style=flat-square&color=0891B2"/>
+
+<br/><br/>
+
+<sub>900+ DSA Problems Solved &nbsp; • &nbsp; LeetCode Max Rating: 1658 &nbsp; • &nbsp; Always Building</sub>
 
 </div>
+
+---
 ## `01` // ABOUT ME
 
 ```yaml
