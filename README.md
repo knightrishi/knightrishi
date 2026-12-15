@@ -2,7 +2,6 @@
 <!-- ========================================================= -->
 <!--                  ARNAV SINGH // GITHUB                    -->
 <!-- ========================================================= -->
-
  <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0B192B,100:164E63&height=220&section=header&text=ARNAV%20SINGH&fontSize=72&fontColor=E2F3F8&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%26%20AI&descSize=16&descColor=67E8F9&descAlignY=70"/>
@@ -32,7 +31,6 @@
 <img width="85%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
 </div>
-
 ## `01` // ABOUT ME
 
 ```yaml
