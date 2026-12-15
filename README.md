@@ -84,10 +84,7 @@ currently_exploring:
 
 ### AI & Emerging Technologies
 
-\<img src="[https://img.shields.io/badge/LLMs-0F172A?style=for-the-badge&logo=openai&logoColor=67E8F9](https://img.shields.io/badge/LLMs-0F172A?style=for-the-badge\&logo=openai\&logoColor=67E8F9)"/>
-\<img src="[https://img.shields.io/badge/RAG-0F172A?style=for-the-badge&logo=googlescholar&logoColor=67E8F9](https://img.shields.io/badge/RAG-0F172A?style=for-the-badge\&logo=googlescholar\&logoColor=67E8F9)"/>
-\<img src="[https://img.shields.io/badge/Vector%20Databases-0F172A?style=for-the-badge&logo=databricks&logoColor=67E8F9](https://img.shields.io/badge/Vector%20Databases-0F172A?style=for-the-badge\&logo=databricks\&logoColor=67E8F9)"/>
-\<img src="[https://img.shields.io/badge/Agentic%20AI-0F172A?style=for-the-badge&logo=probot&logoColor=67E8F9](https://img.shields.io/badge/Agentic%20AI-0F172A?style=for-the-badge\&logo=probot\&logoColor=67E8F9)"/>
+\<img src="[https://img.shields.io/badge/LLMs-0F172A?style=for-the-badge&logo=openai&logoColor=67E8F9](https://img.shields.io/badge/LLMs-0F172A?style=for-the-badge\&logo=openai\&logoColor=67E8F9)"/> \<img src="[https://img.shields.io/badge/RAG-0F172A?style=for-the-badge&logo=googlescholar&logoColor=67E8F9](https://img.shields.io/badge/RAG-0F172A?style=for-the-badge\&logo=googlescholar\&logoColor=67E8F9)"/> \<img src="[https://img.shields.io/badge/Vector%20Databases-0F172A?style=for-the-badge&logo=databricks&logoColor=67E8F9](https://img.shields.io/badge/Vector%20Databases-0F172A?style=for-the-badge\&logo=databricks\&logoColor=67E8F9)"/> \<img src="[https://img.shields.io/badge/Agentic%20AI-0F172A?style=for-the-badge&logo=probot&logoColor=67E8F9](https://img.shields.io/badge/Agentic%20AI-0F172A?style=for-the-badge\&logo=probot\&logoColor=67E8F9)"/>
 
 \</div>
 
@@ -112,8 +109,7 @@ A hybrid crowd, vehicle, and parking management architecture for large-scale pub
 
 \<a href="[https://github.com/knightrishi/ParabitINSS](https://github.com/knightrishi/ParabitINSS)">↗ Explore Repository\</a>
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 ### Distributed Search Engine
 
