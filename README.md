@@ -1,7 +1,5 @@
 <!-- ========================================================= -->
-
 <!--                  ARNAV SINGH // GITHUB                    -->
-
 <!-- ========================================================= -->
 
 <div align="center">
@@ -14,20 +12,28 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-BACKEND%20ENGINEERING-083344?style=for-the-badge&labelColor=020617&color=06B6D4"/> <img src="https://komarev.com/ghpvc/?username=knightrishi&label=VISITORS&color=0891B2&style=for-the-badge&labelColor=020617"/> <img src="https://img.shields.io/github/followers/knightrishi?label=FOLLOWERS&style=for-the-badge&color=0891B2&labelColor=020617"/>
+<img src="https://img.shields.io/badge/FOCUS-BACKEND%20ENGINEERING-083344?style=for-the-badge&labelColor=020617&color=06B6D4"/>
+<img src="https://komarev.com/ghpvc/?username=knightrishi&label=VISITORS&color=0891B2&style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/github/followers/knightrishi?label=FOLLOWERS&style=for-the-badge&color=0891B2&labelColor=020617"/>
 
 <br/><br/>
 
-<a href="https://github.com/knightrishi"> <img src="https://img.shields.io/badge/GITHUB-020617?style=flat-square&logo=github&logoColor=67E8F9"/> </a> <a href="https://linkedin.com/in/arnav-singh-851476318"> <img src="https://img.shields.io/badge/LINKEDIN-020617?style=flat-square&logo=linkedin&logoColor=67E8F9"/> </a> <a href="https://leetcode.com/u/trench_born/"> <img src="https://img.shields.io/badge/LEETCODE-020617?style=flat-square&logo=leetcode&logoColor=67E8F9"/> </a> <a href="https://knightrishi.github.io/"> <img src="https://img.shields.io/badge/PORTFOLIO-020617?style=flat-square&logo=googlechrome&logoColor=67E8F9"/> </a>
+<a href="https://github.com/knightrishi"><img src="https://img.shields.io/badge/GITHUB-020617?style=for-the-badge&logo=github&logoColor=67E8F9"/></a>
+<a href="https://linkedin.com/in/arnav-singh-851476318"><img src="https://img.shields.io/badge/LINKEDIN-020617?style=for-the-badge&logo=linkedin&logoColor=67E8F9"/></a>
+<a href="https://leetcode.com/u/trench_born/"><img src="https://img.shields.io/badge/LEETCODE-020617?style=for-the-badge&logo=leetcode&logoColor=67E8F9"/></a>
+<a href="https://knightrishi.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-020617?style=for-the-badge&logo=googlechrome&logoColor=67E8F9"/></a>
 
 <br/><br/>
 
-<img width="95%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
 </div>
 
-01 // ABOUT ME
+<br/>
 
+## `01 // ABOUT ME`
+
+```yaml
 name: Arnav Singh
 role: Software Engineer | Backend Developer
 education: B.Tech Computer Science & Engineering
@@ -43,143 +49,173 @@ core_interests:
 
 currently_exploring:
   - Large Language Models
-  - Retrieval Augmented Generation (RAG)
+  - Retrieval-Augmented Generation (RAG)
   - Vector Databases
   - AI Agent Architectures
+```
 
-I enjoy understanding how systems work beneath the surface — designing efficient algorithms, building reliable backends, and exploring the intersection of software engineering and AI.
+> *I enjoy understanding how systems work beneath the surface — designing efficient algorithms, building reliable backends, and exploring the intersection of software engineering and AI.*
 
-02 // TECHNOLOGY MATRIX
+<br/>
+
+## `02 // TECHNOLOGY MATRIX`
 
 <div align="center">
 
-Languages
+<table>
+<tr>
+<td align="center" width="50%">
 
+**`LANGUAGES`**
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=java,cpp,c,python,js&theme=dark"/>
 
-Backend & Frameworks
+</td>
+<td align="center" width="50%">
 
+**`BACKEND & FRAMEWORKS`**
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=spring,nodejs,express,react&theme=dark"/>
 
-Databases & Infrastructure
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
 
+**`DATABASES & INFRASTRUCTURE`**
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,docker,git,github,postman&theme=dark"/>
 
-AI & Emerging Technologies
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
 
-<img src="https://img.shields.io/badge/LLMs-0F172A?style=for-the-badge&logo=openai&logoColor=67E8F9"/> <img src="https://img.shields.io/badge/RAG-0F172A?style=for-the-badge&logo=googlescholar&logoColor=67E8F9"/> <img src="https://img.shields.io/badge/Vector%20Databases-0F172A?style=for-the-badge&logo=databricks&logoColor=67E8F9"/> <img src="https://img.shields.io/badge/Agentic%20AI-0F172A?style=for-the-badge&logo=probot&logoColor=67E8F9"/>
+**`AI & EMERGING TECHNOLOGIES`**
+<br/><br/>
+<img src="https://img.shields.io/badge/LLMs-0F172A?style=for-the-badge&logo=openai&logoColor=67E8F9"/>
+<img src="https://img.shields.io/badge/RAG-0F172A?style=for-the-badge&logo=googlescholar&logoColor=67E8F9"/>
+<img src="https://img.shields.io/badge/Vector%20Databases-0F172A?style=for-the-badge&logo=databricks&logoColor=67E8F9"/>
+<img src="https://img.shields.io/badge/Agentic%20AI-0F172A?style=for-the-badge&logo=probot&logoColor=67E8F9"/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
-03 // SELECTED ENGINEERING PROJECTS
+<br/>
+
+## `03 // SELECTED ENGINEERING PROJECTS`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-INSS
+<h3>🛡️ INSS</h3>
+<sub><b>Intelligent Navigation & Sentinel System</b></sub>
+<p>A hybrid crowd, vehicle, and parking management architecture for large-scale public gatherings.</p>
 
-Intelligent Navigation & Sentinel System
+<ul>
+  <li>QR-based identity verification</li>
+  <li>Adaptive crowd monitoring</li>
+  <li>RSSI-based occupancy tracking</li>
+  <li>Checkpoint and parking management</li>
+</ul>
 
-A hybrid crowd, vehicle, and parking management architecture for large-scale public gatherings.
+<p><code>Java</code> <code>Swing</code> <code>JDBC</code> <code>MySQL</code></p>
 
-QR-based identity verification
+<a href="https://github.com/knightrishi/ParabitINSS"><img src="https://img.shields.io/badge/↗_EXPLORE_REPOSITORY-083344?style=flat-square&logo=github&logoColor=67E8F9"/></a>
 
-Adaptive crowd monitoring
+</td>
+<td width="50%" valign="top">
 
-RSSI-based occupancy tracking
+<h3>🔎 Distributed Search Engine</h3>
+<sub><b>Web Crawling & Retrieval Infrastructure</b></sub>
+<p>A search infrastructure built around web crawling, document indexing, and efficient retrieval.</p>
 
-Checkpoint and parking management
+<ul>
+  <li>BFS-based web crawler</li>
+  <li>Inverted indexing architecture</li>
+  <li>Tokenization and stemming pipeline</li>
+  <li>REST-based search APIs</li>
+</ul>
 
-Stack: Java · Swing · JDBC · MySQL
+<p><code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>Jsoup</code></p>
 
-<a href="https://github.com/knightrishi/ParabitINSS">↗ Explore Repository</a>
-
-</td> <td width="50%" valign="top">
-
-Distributed Search Engine
-
-A search infrastructure built around web crawling, document indexing, and efficient retrieval.
-
-BFS-based web crawler
-
-Inverted indexing architecture
-
-Tokenization and stemming pipeline
-
-REST-based search APIs
-
-Stack: Java · Spring Boot · MySQL · Jsoup
-
-<a href="https://github.com/knightrishi">↗ Explore Repositories</a>
+<a href="https://github.com/knightrishi"><img src="https://img.shields.io/badge/↗_EXPLORE_REPOSITORIES-083344?style=flat-square&logo=github&logoColor=67E8F9"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-LifeLine
+<h3>🩸 LifeLine</h3>
+<sub><b>Blood Donation & Donor Management Platform</b></sub>
+<p>A full-stack MERN platform streamlining blood donor discovery and donation coordination.</p>
 
-A MERN-based blood donation and donor management platform.
+<ul>
+  <li>Donor and recipient matching</li>
+  <li>Dedicated user dashboards</li>
+  <li>End-to-end donation management</li>
+  <li>Responsive web interface</li>
+</ul>
 
-Donor and recipient matching
+<p><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code></p>
 
-User dashboards
-
-Donation management
-
-Responsive interface
-
-Stack: MongoDB · Express · React · Node.js
-
-<a href="https://github.com/knightrishi">↗ Explore Repositories</a>
+<a href="https://github.com/knightrishi"><img src="https://img.shields.io/badge/↗_EXPLORE_REPOSITORIES-083344?style=flat-square&logo=github&logoColor=67E8F9"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-Distributed Rate Limiter
+<h3>⚡ Distributed Rate Limiter</h3>
+<sub><b>High-Throughput Request Control Service</b></sub>
+<p>A backend service exploring distributed request control and rate-limiting strategies.</p>
 
-A backend service exploring distributed request control and rate-limiting strategies.
+<ul>
+  <li>Redis-backed request tracking</li>
+  <li>Centralized rate-limit state</li>
+  <li>Spring Boot REST endpoints</li>
+</ul>
 
-Redis-backed request tracking
+<p><code>Java</code> <code>Spring Boot</code> <code>Redis</code></p>
 
-Centralized rate-limit state
+<a href="https://github.com/knightrishi"><img src="https://img.shields.io/badge/↗_EXPLORE_REPOSITORIES-083344?style=flat-square&logo=github&logoColor=67E8F9"/></a>
 
-Spring Boot REST endpoints
+</td>
+</tr>
+</table>
 
-Stack: Java · Spring Boot · Redis
+<br/>
 
-<a href="https://github.com/knightrishi">↗ Explore Repositories</a>
-
-</td> </tr> </table>
-
-04 // PROBLEM SOLVING
+## `04 // PROBLEM SOLVING`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/900%2B-PROBLEMS%20SOLVED-083344?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/1658-LEETCODE%20MAX%20RATING-083344?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/950-CODEFORCES%20MAX%20RATING-083344?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/900%2B-PROBLEMS%20SOLVED-083344?style=for-the-badge&labelColor=020617&color=0891B2"/>
+<img src="https://img.shields.io/badge/1658-LEETCODE%20MAX%20RATING-083344?style=for-the-badge&labelColor=020617&color=0891B2"/>
+<img src="https://img.shields.io/badge/950-CODEFORCES%20MAX%20RATING-083344?style=for-the-badge&labelColor=020617&color=0891B2"/>
 
 <br/><br/>
 
 <a href="https://leetcode.com/u/trench_born/">
-<img src="https://leetcard.jacoblin.cool/trench_born?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="65%"/>
+  <img src="https://leetcard.jacoblin.cool/trench_born?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="68%"/>
 </a>
 
 </div>
 
-05 // GITHUB ANALYTICS
+<br/>
+
+## `05 // GITHUB ANALYTICS`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=knightrishi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=67E8F9&icon_color=22D3EE&text_color=CBD5E1"/>
+<p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=knightrishi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=67E8F9&icon_color=22D3EE&text_color=CBD5E1"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knightrishi&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=67E8F9&text_color=CBD5E1"/>
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knightrishi&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=67E8F9&text_color=CBD5E1"/>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=knightrishi&theme=tokyonight&hide_border=true&background=020617&ring=22D3EE&fire=22D3EE&currStreakLabel=67E8F9"/>
+<img width="92%" src="https://streak-stats.demolab.com?user=knightrishi&theme=tokyonight&hide_border=true&background=020617&ring=22D3EE&fire=22D3EE&currStreakLabel=67E8F9"/>
 
 <br/><br/>
 
@@ -187,12 +223,16 @@ Stack: Java · Spring Boot · Redis
 
 </div>
 
-06 // CURRENT TRANSMISSION
+<br/>
 
-[STATUS]       LEARNING & BUILDING
-[FOCUS]        BACKEND SYSTEMS + AI ENGINEERING
-[EXPLORING]    AGENTIC AI / RAG / SYSTEM DESIGN
-[OBJECTIVE]    BUILD THINGS THAT SCALE.
+## `06 // CURRENT TRANSMISSION`
+
+```ini
+[STATUS]      = LEARNING & BUILDING
+[FOCUS]       = BACKEND SYSTEMS + AI ENGINEERING
+[EXPLORING]   = AGENTIC AI / RAG / SYSTEM DESIGN
+[OBJECTIVE]   = BUILD THINGS THAT SCALE.
+```
 
 <div align="center">
 
@@ -200,10 +240,8 @@ Stack: Java · Spring Boot · Redis
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:083344,100:06B6D4&height=120&section=footer"/>
 
-ENGINEER WITH INTENT. BUILD WITH PRECISION.
+**`ENGINEER WITH INTENT. BUILD WITH PRECISION.`**
 
 <sub>Less noise. More engineering. One commit at a time.</sub>
-
-<br/>
 
 </div>
